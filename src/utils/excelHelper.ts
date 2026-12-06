@@ -28,25 +28,15 @@ export async function parseExcelOrCsvFile(
 }
 
 export function downloadSampleExcelTemplate(): void {
-  const sampleRows = [
-    ['编号', '班级', '中文姓名', '英文姓名', '家长电话'],
-    ['1', '1C', '杨程皓', 'ADRIEL YEOH ZHENG HAO', '012-3456789'],
-    ['2', '1C', '陈欣怡', 'CHLOE TAN XIN YI', '012-3456789 / 019-8765432'],
-    ['3', '1C', '林子轩', 'JAYDEN LIM ZI XUAN', ''],
-    ['4', '1C', '黄宇晨', 'ETHAN NG YU CHEN', ''],
-    ['5', '1C', '李恩熙', 'SOPHIE LEE EN XI', ''],
-    ['6', '1C', '张乐萱', 'EMILY CHONG LE XUAN', ''],
-    ['7', '1C', '王俊凯', 'LUCAS WONG JUN KAI', ''],
-    ['8', '1C', '郑可欣', 'HANNAH TEE KE XIN', ''],
-  ];
+  const templateRows = [['编号', '班级', '中文姓名', '英文姓名', '家长电话']];
 
-  const worksheet = XLSX.utils.aoa_to_sheet(sampleRows);
+  const worksheet = XLSX.utils.aoa_to_sheet(templateRows);
   worksheet['!cols'] = [
     { wch: 8 },
     { wch: 10 },
     { wch: 16 },
     { wch: 28 },
-    { wch: 18 },
+    { wch: 22 },
   ];
 
   const workbook = XLSX.utils.book_new();
