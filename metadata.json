@@ -1,0 +1,8 @@
+{
+  "name": "一年级学生名卡生成器",
+  "description": "专为班主任设计的学生名卡批量生成工具，支持上传Excel名单、自定义排版字体与边框，每页A4纸自动排版8张大小一致的名卡并一键导出PDF打印。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
