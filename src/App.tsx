@@ -27,7 +27,7 @@ import {
 type ActiveTab = 'roster' | 'template';
 
 export default function App() {
-  const [students, setStudents] = useState<StudentRecord[]>(DEFAULT_DEMO_ROSTER);
+  const [students, setStudents] = useState<StudentRecord[]>([]);
   const [defaultClassName, setDefaultClassName] = useState('1C');
   const [config, setConfig] = useState<TemplateConfig>(() => createDefaultTemplateConfig());
   const [activeTab, setActiveTab] = useState<ActiveTab>('roster');
